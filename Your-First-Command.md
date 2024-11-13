@@ -1,0 +1,1 @@
+Quickly learn the basics and create your first command
