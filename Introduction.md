@@ -1,1 +1,0 @@
-Welcome to the wiki for the playranked command library.
